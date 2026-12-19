@@ -120,14 +120,6 @@ Two containers: one crashes on purpose, the other **catches every crash** from D
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff9ecd,100:9b72cf&height=3" width="100%"/>
 
-<h2 align="center">📊 github vibes</h2>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=Veda-1503&theme=tokyonight&hide_border=true&background=1a0a2e&ring=c77dff&fire=ff9ecd&currStreakLabel=ff9ecd&sideLabels=c77dff&currStreakNum=ffffff&sideNums=ffffff&dates=e0aaff" width="600"/>
-<br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Veda-1503&theme=tokyo-night&hide_border=true&bg_color=1a0a2e&color=c77dff&line=ff9ecd&point=ffffff&area=true&area_color=c77dff" width="100%"/>
-</div>
-
 <br/>
 
 <div align="center">
