@@ -15,7 +15,7 @@
 <tr>
 <td width="55%" valign="middle">
 
-### 🌷 about me
+### 🌷 About Me
 
 🎓 Final-year **B.Tech CSE (Data Science)** · Dayananda Sagar University, Bengaluru
 
@@ -36,7 +36,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff9ecd,100:9b72cf&height=3" width="100%"/>
 
-<h2 align="center">🚀 things i've built</h2>
+<h2 align="center">Things I've Built</h2>
 
 <table>
 <tr>
@@ -97,7 +97,7 @@ Two containers: one crashes on purpose, the other **catches every crash** from D
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff9ecd,100:9b72cf&height=3" width="100%"/>
 
-<h2 align="center">🛠️ my toolbox</h2>
+<h2 align="center">🛠️ My Toolbox</h2>
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,docker&theme=dark" />
@@ -105,7 +105,7 @@ Two containers: one crashes on purpose, the other **catches every crash** from D
 <img src="https://skillicons.dev/icons?i=flask,git,azure,mongodb,react&theme=dark" />
 </div>
 
-<h2 align="center">🏅 certifications</h2>
+<h2 align="center">🏅 Certifications</h2>
 
 <div align="center">
 
